@@ -1,6 +1,3 @@
-
-# Commands and permissions
-
 ### Tips
 - **You can use /hs instead of /hubselector**  
 - **You can use `*` instead of hub name using `/hub` command to teleport to random hub.** It's usefull
