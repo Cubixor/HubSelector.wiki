@@ -1,4 +1,3 @@
-# Installation
 **You need to install the plugin on either bungeecord server and all lobby servers**
 
 ### Bungeecord server
