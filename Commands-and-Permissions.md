@@ -35,4 +35,5 @@
 | `hub.bypass.full` | Join full hubs |
 | `hub.bypass.inactive` | Join inactive hubs |
 | `hub.bypass.cooldown` | Bypass join cooldown |
+| `hub.bypass.queuepaused` | Bypass paused queue |
 | `hub.bypass.commandblocker` | Bypass queue command blocker |
