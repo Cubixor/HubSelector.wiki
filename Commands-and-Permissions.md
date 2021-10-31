@@ -26,7 +26,7 @@
 | `/hs pausequeue <true/false>` | Pause or resume queue | `hub.command.pausequeue` |
 | `/hs skipqueue <player>` | Make the player skip the queue | `hub.command.skipqueue` |
 | `/hs menu` | Open hubs menu | `hub.command.menu` |
-| `/hs menu [player]` | Open hubs menu for specified player | `hub.command.menu.others` |
+| `/hs menu <player>` | Open hubs menu for specified player | `hub.command.menu.others` |
 
 ## Bypasses
 | Permission | Description |
